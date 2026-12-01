@@ -41,7 +41,7 @@
        <!-- trostomaten  -->
        <div class="product">
         <h2>trostomaten</h2>
-        <img src="images/trostomaten.jpg" alt="bak trostomaten" />
+        <img src="images/trostomaten.jpg" alt="bak trostomaten 100G" />
         <!-- prijs  -->
         <p>&euro; 2,30</p>
         <!-- voor extra info  -->
@@ -81,7 +81,7 @@
        <!-- bloemkool  -->
        <div class="product">
         <h2>bloemkool</h2>
-        <img src="images/bloemkool.jpg" alt="een bloemkool 800G" />
+        <img src="images/bloemkool.jpg" alt="een rol bloemkool 800G" />
         <!-- prijs  -->
         <p>&euro; 1,60</p>
         <!-- voor extra info  -->
@@ -91,7 +91,7 @@
         <!-- rode bieten  -->
        <div class="product">
         <h2>zak rode bieten</h2>
-        <img src="images/rodebieten.jpg" alt="zak roe bieten 500G" />
+        <img src="images/rodebieten.jpg" alt="zak rode bieten 500G" />
         <!-- prijs  -->
         <p>&euro; 1,60</p>
         <!-- voor extra info  -->
