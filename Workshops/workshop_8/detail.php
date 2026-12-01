@@ -1,3 +1,8 @@
+<?php 
+include "includes/db.php";
+// het id uit de link: detail.php?id=2 geeft 2
+$id = $_GET['id'] ?? 0;
+?>
 <?php include "includes/header.php"; ?>
            <a href="index.php" class="knop">&larr; Terug naar alle sneakers</a>
 
