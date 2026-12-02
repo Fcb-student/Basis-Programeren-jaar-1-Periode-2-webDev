@@ -19,6 +19,9 @@
         <div class="product">bak champignons 200G</div>
         <div class="product">bloemkool 800G</div>
         <div class="product">zak rode bieten 500G</div>
+        <div class="product">zak broccoli 400G</div>
+        <div class="product">Verse flespompoen 1KG</div>
+        <div class="product">Verse prei 1 stuk</div>
     </div>
 
   </body>
