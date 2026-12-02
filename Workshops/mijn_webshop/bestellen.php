@@ -1,10 +1,18 @@
+<?php
+include "includes/db.php";
+// Welk product wordt besteld? bestellen.php?id=1
+$id = $_GET['id'] ?? 0;
+$stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
+$stmt->execute([$id]);
+$product = $stmt->fetch();
+?>
 <?php include "includes/header.php"; ?>
        <!-- hier komen de producten met plaatje en prijs samen met een link voor extra informatie  -->
        <!-- wat er is  -->
      <div id="content">
             <a href="detail.php" class="knop">&larr; Terug naar de product</a>
-            <h2>Bestellen: zak aardappelen 3KG</h2>
-            <form class="formulier">
+            <h2>Bestellen: <?php echo $product['naam']; ?></h2>
+ <form action="bedankt.php" method="post" class="formulier">                <input type="hidden" name="id" value="<?php echo $id; ?>">
                 <div class="veld">
                     <label for="voornaam">voormaan</label>
                     <input type="text" id="voornaam" name="voornaam" placeholder="Bijvoorbeeld: Chloe" required>
@@ -37,7 +45,10 @@
 
                 <div class="veld vinkje"></div>
 
-                <input type="submit" value="Bestelling plaatsen" class="knop">
+                <input type="submit" value="Bestelling plaatsen" class="knop" >
+               
             </form>
+            <!-- Onzichtbaar veld: stuurt ,ee welk product besteld wordt -->
+             <input type="hidden" name="product_id" value="<?php echo $product['id']; ?>
              </div> <!-- einde content  -->
 <?php include "includes/footer.php"; ?>

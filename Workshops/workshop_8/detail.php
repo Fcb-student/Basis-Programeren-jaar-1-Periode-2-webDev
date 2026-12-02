@@ -2,18 +2,26 @@
 include "includes/db.php";
 // het id uit de link: detail.php?id=2 geeft 2
 $id = $_GET['id'] ?? 0;
-echo "je hebt product " . $id . " gekozen.";
+// Haal het product met dit id uit de database
+$stmt =$pdo->prepare("SELECT * FROM producten WHERE id = ?");
+$stmt->execute([$id]);
+$product = $stmt->fetch();
 ?>
 <?php include "includes/header.php"; ?>
            <a href="index.php" class="knop">&larr; Terug naar alle sneakers</a>
 
+        <?php if ($product) {?>
            <div class="detail">
-                <img src="images/groenesneakers.jpg" alt="Adidad Groen">
+                <img src="images/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam']; ?>">
                 <div class="info">
-                    <h2>Adidad groen</h2>
-                    <p class="prijs">$ 109,99</p>
-                    <p>De groene adidas is een relatieve populaire sneaker met ingebouwde air demping en lucht circulatie zodat je comfortabel zit voor de hele dag</p>
-                    <a href="bestellen.php" class="knop">Bestellen</a>
+                    <h2><?php echo $product['naam']; ?></h2>
+                    <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
+                    <p><?php echo $product['omschrijving']; ?></p>
+                    <a href="bestellen.php?id=<?php echo $product['id']; ?>" class="knop">Bestellen</a>
+                    
+            <?php } else { ?>
+        <P>Dit product bestaat niet.</p>
+        <?php } ?>
                 </div>
            </div>
 <?php include "includes/footer.php"; ?>
