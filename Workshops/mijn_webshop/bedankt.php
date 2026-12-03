@@ -11,6 +11,7 @@ $stmt->execute([$_POST['id'] ?? 0]);
 $product = $stmt->fetch();
 ?>
 <?php include "includes/header.php"; ?>
+<div id="content">
 
 <h2>Bedankt, <?php echo $voornaam; ?>!</h2>
 <?php $totaal = $aantal * $product['prijs']; ?>
@@ -20,5 +21,6 @@ $product = $stmt->fetch();
 </p>
 <p>Je bestelling van de <strong><?php echo $product['naam']; ?></strong> is ontvangen.</p>
 <a href="index.php" class="knop">&larr; Terug naar de verse producten</a>
+</div>
 
 <?php include "includes/footer.php"; ?>

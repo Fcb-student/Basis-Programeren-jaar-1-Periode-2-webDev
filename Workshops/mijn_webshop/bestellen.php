@@ -7,12 +7,12 @@ $stmt->execute([$id]);
 $product = $stmt->fetch();
 ?>
 <?php include "includes/header.php"; ?>
-       <!-- hier komen de producten met plaatje en prijs samen met een link voor extra informatie  -->
+       <!-- hier moet je informatie geven voordat je kunt bestellen  -->
        <!-- wat er is  -->
      <div id="content">
             <a href="detail.php" class="knop">&larr; Terug naar de product</a>
             <h2>Bestellen: <?php echo $product['naam']; ?></h2>
- <form action="bedankt.php" method="post" class="formulier">                <input type="hidden" name="id" value="<?php echo $id; ?>">
+        <form action="bedankt.php" method="post" class="formulier">                <input type="hidden" name="id" value="<?php echo $id; ?>">
                 <div class="veld">
                     <label for="voornaam">voormaan</label>
                     <input type="text" id="voornaam" name="voornaam" placeholder="Bijvoorbeeld: Chloe" required>
@@ -29,7 +29,7 @@ $product = $stmt->fetch();
                 </div>
 
                 <div class="veld">
-                    <label for="locatie">Woonplaats</label>
+                    <label for="locatie">Locatie</label>
                     <input type="locatie" id="locatie" name="locatie" required>
                 </div>
 
@@ -48,7 +48,7 @@ $product = $stmt->fetch();
                 <input type="submit" value="Bestelling plaatsen" class="knop" >
                
             </form>
+            </div><!-- einde content -->
             <!-- Onzichtbaar veld: stuurt ,ee welk product besteld wordt -->
              <input type="hidden" name="product_id" value="<?php echo $product['id']; ?>
-             </div> <!-- einde content  -->
-<?php include "includes/footer.php"; ?>
+            <?php include "includes/footer.php"; ?>
