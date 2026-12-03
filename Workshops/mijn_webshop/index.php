@@ -7,7 +7,7 @@ $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
        <!-- hier komen de producten met plaatje en prijs samen met een link voor extra informatie  -->
        <!-- wat er is  -->
      <div id="content">
-        <h2>Hier komen de producten</h2>
+        <h2>Lijst van producten</h2>
         <div class="producten">
        <!-- welke producten beschikbaar zijn  -->
         <?php foreach ($producten as $product) { ?>
