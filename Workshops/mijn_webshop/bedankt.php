@@ -20,7 +20,6 @@ $product = $stmt->fetch();
     Totaal: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
 </p>
 <p>Je bestelling van de <strong><?php echo $product['naam']; ?></strong> is ontvangen.</p>
-<a href="index.php" class="knop">&larr; Terug naar de verse producten</a>
 </div>
 
 <?php include "includes/footer.php"; ?>
