@@ -30,7 +30,13 @@ $product = $stmt->fetch();
 
                 <div class="veld">
                     <label for="locatie">Locatie</label>
-                    <input type="locatie" id="locatie" name="locatie" required>
+                    <select name="locatie" id="locatie">
+                        <option value="hilversum">Hilversum</option>
+                        <option value="bussum">Bussum</option>
+                        <option value="utrecht">Utrecht</option>
+                        <option value="amsterdam">Amsterdam</option>
+                        <option value="hollandse rading">Hollandse Rading</option>
+                    </select>
                 </div>
 
                 <div class="veld">
