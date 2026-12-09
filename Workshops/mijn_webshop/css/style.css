@@ -1,6 +1,13 @@
 *{
     box-sizing: border-box;/* padding telt mee in de breedte*/
 }
+.root {
+    --hoofdkleur: #d9480f;
+    --hoofdkleur-donker: #b33c0c;
+    --achtergrond: #f4f4f4;
+    --tekst: #333333;
+    --kaart: #ffffff;
+}
 /* detail over inhoud body */
 #body {
     font-family: Arial, sans-serif;
@@ -61,6 +68,7 @@
     transform: translateY(8px);
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
 }
+
 /* grootte van de plaatjes*/
 .product img{
     width: 100%;
@@ -86,6 +94,11 @@
 }
 .knop:hover {
     background-color: #b33c0c;
+}
+
+.foto{
+    overflow: hidden;
+    border-radius: 4px;
 }
 
 .detail {
