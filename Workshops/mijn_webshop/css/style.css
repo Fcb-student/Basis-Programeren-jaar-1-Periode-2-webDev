@@ -1,7 +1,7 @@
 *{
     box-sizing: border-box;/* padding telt mee in de breedte*/
 }
-/* mijn kleurenpaletten */
+/* mijn kleurenpaleten */
 :root {
     --hoofdkleur: #d9480f;
     --hoofdkleur-donker: #b33c0c;
@@ -40,6 +40,7 @@
     justify-content: space-between;
     align-items: center;
 }
+/* algemen menu */
 #menu {
     display:flex;
     gap: 20px;
@@ -71,6 +72,7 @@
     transition:all 0.5s ease-in;
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
 }
+/* de plaatje beweegt en er is grijze schaduw */
 .product:hover{
     background-color: var(--product-hover);
     transform: translateY(8px);
@@ -90,7 +92,7 @@
     font-weight: bold;
     font-family: 20px;
 }
-
+/* de knop kleur en psoitie */
 .knop {
     display: inline-block;
     background-color: var(--hoofdkleur);
@@ -100,20 +102,17 @@
     border-radius: 4px;
     text-decoration: none;
 }
+/* verandert naar wat donkere kleur */
 .knop:hover {
     background-color: var(--hoofdkleur-donker);
 }
-
-.foto{
-    overflow: hidden;
-    border-radius: 4px;
-}
-
+/* lining van alle info */
 .detail {
     display: flex;
     gap: 30px;
     margin-top: 20px;
 }
+/* lining van de de detail foto */
 .detail img {
     width: 450px;
     border-radius: 8px;
@@ -126,19 +125,21 @@
     padding: 20px;
     text-align: center;
 }
-
+/* hoe groot het formulier is  */
 .formulier{
     max-width: 400px;
 }
-
+/* verschil in hoogte */
 .veld{
     margin-bottom: 15px;
 }
+/* vorm van de veld */
 .veld label{
     display: block;
     margin-bottom: 5px;
     font-weight: bold;
 }
+/* hoe groot het veld is*/
 .veld input,
 .veld select{
     width: 100%;
@@ -147,16 +148,17 @@
     border-radius: 4px;
     font-size: 16px;
 }
-
+/* vinkje om toestemming te geven */
 .vinkje{
     display: flex;
     gap: 8px;
     align-items: center;
 }
+/* klink en vinkje reageerd */
 .vinkje input{
     width: auto;
 }
-
+/* bestel knop als alles klaar is */
 input.knop{
     border: none;
     font-size: 16px;
