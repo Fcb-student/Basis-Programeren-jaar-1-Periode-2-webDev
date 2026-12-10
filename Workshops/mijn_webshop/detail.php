@@ -1,4 +1,5 @@
 <?php 
+// database komt erbij
 include "includes/db.php";
 // het id uit de link: detail.php?id=2 geeft 2
 $id = $_GET['id'] ?? 0;
@@ -16,6 +17,7 @@ $product = $stmt->fetch();
 
       <?php if ($product)  {?>
         <div class="detail">
+          <!-- afbeelding van het product -->
          <img src="images/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam']; ?>">
          <div class="info">
             <h2><?php echo $product['naam']; ?></h2>

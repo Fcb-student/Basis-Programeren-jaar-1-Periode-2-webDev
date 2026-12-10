@@ -1,4 +1,5 @@
 <?php
+// database komt erbij
 include "includes/db.php";
 // Haal alle producten uit de database
 $producten = $pdo->query("SELECT * FROM producten")->fetchAll();

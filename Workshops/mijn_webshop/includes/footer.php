@@ -2,7 +2,7 @@
      <!-- footer met overige info  -->
      <div id="footer">
       <div id="watermerk, extra informatie">
-        Groente man@, Oogst 2026, boerengemeenschap, licensie boerenmarkt@
+        Groente man@, Oogst 2026, boerengemeenschap, licensie Boerenmarkt@
       </div>
      </div>
     </div>
